@@ -129,10 +129,3 @@ Bạn có thể đổi trong file `.env`.
 - Seed sẽ tự chạy khi database chưa có dữ liệu.
 - Nếu muốn reset dữ liệu demo, vào trang **Admin** và bấm **Khôi phục demo**.
 
-## Mở rộng tiếp theo
-
-- Thêm đăng nhập / đăng ký khách hàng
-- Thêm thanh toán online thật (VNPay / MoMo / ZaloPay)
-- Thêm upload ảnh sản phẩm bằng Cloudinary
-- Thêm phân quyền admin / nhân viên kỹ thuật
-- Thêm báo giá sửa theo model tự động
